@@ -72,6 +72,19 @@
 // Resultado: Me gusta HTML y HTML es genial
 
 
+// .Set - Set es una herramienta de JavaScript que permite guardar valores sin repetir.
+// </> JavaScript
+// let numeros = [1, 2, 3, 2, 4, 1, 5];
+// let unicos = new Set(numeros);
+// console.log(unicos);
+// Resultado: Set(5) {1, 2, 3, 4, 5}
+
+
+// .Math.max() - Este método devuelve el número más grande entre varios valores.
+// let numeros = [15, 8, 32, 4, 21];
+// console.log(Math.max(15, 8, 32, 4, 21));
+// Resultado: 32
+
 
 // METODOS DE ARRAY (ARREGLOS)
 
@@ -143,7 +156,7 @@
 // Resultado: Hola, soy Danny y tengo 17 años
 
 
-// .set - Set es una herramienta de JavaScript que permite guardar valores sin repetir.
+// .Set - Set es una herramienta de JavaScript que permite guardar valores sin repetir.
 // </> JavaScript
 // let numeros = [1, 2, 3, 2, 4, 1, 5];
 // let unicos = new Set(numeros);
@@ -156,6 +169,20 @@
 // console.log(resultado);
 // Resultado: [1, 2, 3, 4, 5]
 // Los tres puntos ... se llaman operador spread. Aquí nos permiten expandir los elementos del conjunto dentro de un nuevo array.
+
+
+// .Math.max() - Este método devuelve el número más grande entre varios valores.
+// let numeros = [15, 8, 32, 4, 21];
+// console.log(Math.max(15, 8, 32, 4, 21));
+// Resultado: 32
+// ¿Pero cómo lo usamos con un array?
+// Aquí entra algo que ya aprendiste: el operador ... (spread).
+// let numeros = [15, 8, 32, 4, 21];
+// let mayor = Math.max(...numeros);
+// console.log(mayor);
+// Resultado: 32
+
+
 
 // METODOS Y HERRAMIENTAS ADICIONALES
 
