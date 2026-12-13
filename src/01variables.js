@@ -143,6 +143,19 @@
 // Resultado: Hola, soy Danny y tengo 17 años
 
 
+// .set - Set es una herramienta de JavaScript que permite guardar valores sin repetir.
+// </> JavaScript
+// let numeros = [1, 2, 3, 2, 4, 1, 5];
+// let unicos = new Set(numeros);
+// console.log(unicos);
+// Resultado: Set(5) {1, 2, 3, 4, 5}
+// Pero hay un pequeño detalle...
+// Set crea un conjunto, no un array. Si queremos convertirlo nuevamente en un array, podemos utilizar:
+// </> JavaScript
+// let resultado = [...unicos];
+// console.log(resultado);
+// Resultado: [1, 2, 3, 4, 5]
+// Los tres puntos ... se llaman operador spread. Aquí nos permiten expandir los elementos del conjunto dentro de un nuevo array.
 
 // METODOS Y HERRAMIENTAS ADICIONALES
 
