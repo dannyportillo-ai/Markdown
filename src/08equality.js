@@ -1,6 +1,9 @@
 // true 1
 // false 0
 // ! es diferente 
+// = Asignación 
+// == Comparación flexible
+// == Comparación estricta
 
 // Igualdad Debil - equality loose 
 console.log(20 == '20');
